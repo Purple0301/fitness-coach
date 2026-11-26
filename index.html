@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <title>健身助理教練</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="離線可用的個人健身教練：課表生成、訓練紀錄、飲食追蹤與進步圖表。">
+  <meta name="theme-color" content="#2a78d6" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#1a1a19" media="(prefers-color-scheme: dark)">
+
+  <!-- iOS standalone / home-screen support. Keep both: Chrome warns that the
+       apple- prefixed one is deprecated, but iOS Safari still reads it. -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="健身教練">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="appbar">
+    <h1 id="appTitle">今日</h1>
+    <button id="settingsBtn" class="icon-btn" aria-label="設定">⚙</button>
+  </header>
+
+  <main id="view" class="view" tabindex="-1"><!-- rendered by js/app.js --></main>
+
+  <nav class="tabbar" aria-label="主要導覽">
+    <button class="tab is-active" data-tab="today"><span class="tab-ico">🏋️</span>今日</button>
+    <button class="tab" data-tab="program"><span class="tab-ico">📋</span>課表</button>
+    <button class="tab" data-tab="food"><span class="tab-ico">🍽️</span>飲食</button>
+    <button class="tab" data-tab="stats"><span class="tab-ico">📈</span>數據</button>
+  </nav>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
